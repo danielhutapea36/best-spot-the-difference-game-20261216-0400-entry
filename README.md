@@ -1,3 +1,9 @@
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/danielhutapea36/best-spot-the-difference-game-20261216-0400-entry/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/danielhutapea36/best-spot-the-difference-game-20261216-0400-entry/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+
+Entry for the [Make the best spot the difference game](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400) bounty on make.fun.
+
 # Harbour Lights — Spot the Difference
 
 A spot-the-difference hunt in three original scenes, drawn entirely in code
